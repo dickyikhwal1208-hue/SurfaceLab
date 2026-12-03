@@ -1,0 +1,1 @@
+Tambahkan citra milik sendiri atau citra MVTec AD yang diizinkan untuk didistribusikan. Struktur: carpet/train/good/000.png; carpet/test/<defect>/000.png; carpet/ground_truth/<defect>/000_mask.png. Ulangi untuk grid, leather, tile, wood. File asli tidak disertakan.
